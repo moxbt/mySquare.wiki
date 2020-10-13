@@ -9,7 +9,8 @@ addAttribute({
  name: "이름",
  id: "아이디",
  default: function(square) {square.style.borderRadius = "예시"},
- style: "document.getElementById("square").style.borderRadius"
+ style: "document.getElementById("square").style.borderRadius",
+ save: function(square) {}
 })
 ```
 
@@ -24,6 +25,8 @@ addAttribute({
 `id`: input의 id입니다. 이 id는 다양하게 활용되며 매우 중요하므로, 신중히 골라주시기 바랍니다.
 
 `default`: 네모의 기본 스타일 값을 function으로 정의합니다. square가 기본으로 제공됩니다. 예를 들어 square.style.borderRadius = "100px"을 통해 네모의 굴곡을 100px로 초기 설정할 수 있습니다.
+
+`save`: 도형 저장 버튼을 눌렀을 때 실행될 코드입니다.
 
 `style`: 이 필드가 네모에서 해당하는 부분을 String으로 작성합니다. 예를 들어 이 필드가 borderRadius와 관련된 필드라면, `document.getElementById("square").style.borderRadius"를 통해 이 필드가 borderRadius와 관련있다는 것을 사전에 정의할 수 있습니다.
 
